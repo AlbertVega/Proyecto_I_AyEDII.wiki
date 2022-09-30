@@ -1,1 +1,1 @@
-  ,
+El algoritmo de paginación se uso para el manejo de memoria en este problema se utilizo a la hora de enviar la imagen ya que se tenia que enviar de manera segmentada y para esto se tuvo que utilizar la paginación, para guardar los segmentos de la imagen en un puntero como mat.
